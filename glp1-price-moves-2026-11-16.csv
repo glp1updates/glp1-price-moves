@@ -1,0 +1,51 @@
+date_recorded,provider,verified_partner,plan,old_price_usd_per_month,new_price_usd_per_month,change_pct,direction,source_url,tracker_url,sale,price_unit
+2026-10-13,Yucca Health,false,GLP-1 (Semaglutide): 6-month plan,125,75,-40.0,cut,https://tryyucca.com/treatments/semaglutide,https://glp1updates.com/price-moves,,month
+2026-10-13,Yucca Health,false,GLP-1 (Semaglutide): month-to-month,146,89,-39.0,cut,https://tryyucca.com/treatments/semaglutide,https://glp1updates.com/price-moves,,month
+2026-10-13,Yucca Health,false,GLP-1 + GIP (Tirzepatide): 6-month plan,225,125,-44.4,cut,https://tryyucca.com/treatments/tirzepatide,https://glp1updates.com/price-moves,,month
+2026-10-13,Yucca Health,false,GLP-1 + GIP (Tirzepatide): month-to-month,258,139,-46.1,cut,https://tryyucca.com/treatments/tirzepatide,https://glp1updates.com/price-moves,,month
+2026-10-18,Noom Med,false,Microdose GLP-1Rx Program,199,179,-10.1,cut,https://www.noom.com/med/pricing/,https://glp1updates.com/price-moves,,month
+2026-10-21,Maximus,false,Compounded tirzepatide: 12-month plan,149.99,99.99,-33.3,cut,https://www.maximustribe.com/weight-loss,https://glp1updates.com/price-moves,,month
+2026-10-21,Maximus,false,Compounded tirzepatide: 2-month plan,249.99,199.99,-20.0,cut,https://www.maximustribe.com/weight-loss,https://glp1updates.com/price-moves,,month
+2026-10-21,Maximus,false,Compounded tirzepatide: 4-month plan,219.99,149.99,-31.8,cut,https://www.maximustribe.com/weight-loss,https://glp1updates.com/price-moves,,month
+2026-10-21,Maximus,false,Compounded tirzepatide: 6-month plan,199.99,119.99,-40.0,cut,https://www.maximustribe.com/weight-loss,https://glp1updates.com/price-moves,,month
+2026-10-26,MEDVi,false,MEDVi Semaglutide program,299,199,-33.4,cut,https://glp1.medvi.org/,https://glp1updates.com/price-moves,,month
+2026-10-26,Pallas Health,false,Mounjaro®,1349,1099,-18.5,cut,https://www.pallashealth.co/treatments/mounjaro,https://glp1updates.com/price-moves,,4 weeks
+2026-10-26,Pallas Health,false,Ozempic®,1299,649,-50.0,cut,https://www.pallashealth.co/treatments/ozempic,https://glp1updates.com/price-moves,,4 weeks
+2026-10-26,Pallas Health,false,Wegovy®,1349,599,-55.6,cut,https://www.pallashealth.co/treatments/wegovy,https://glp1updates.com/price-moves,,4 weeks
+2026-10-26,Pallas Health,false,Zepbound®,1069,599,-44.0,cut,https://www.pallashealth.co/treatments/zepbound,https://glp1updates.com/price-moves,,4 weeks
+2026-10-26,Strut Health,true,Compounded tirzepatide injection,149,219,+47.0,rise,https://www.struthealth.com/mens-weight-loss/injectable-tirzepatide,https://glp1updates.com/price-moves,,month
+2026-11-02,Strut Health,true,Compounded tirzepatide injection,219,149,-32.0,cut,https://www.struthealth.com/mens-weight-loss/injectable-tirzepatide,https://glp1updates.com/price-moves,,month
+2026-11-03,Embody,true,Compounded semaglutide: 12-month supply,69,49,-29.0,cut,https://joinem.co/products/compounded-semaglutide-injection-twelve-month-supply,https://glp1updates.com/price-moves,started,month
+2026-11-03,Embody,true,Compounded tirzepatide: 12-month supply,119,99,-16.8,cut,https://joinem.co/products/compounded-tirzepatide-injection-twelve-month-supply,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Semaglutide Microdose: 12-month plan,119,89,-25.2,cut,https://www.bmimd.com/compounded-semaglutide-microdose/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Semaglutide Microdose: 3-month plan,149,109,-26.8,cut,https://www.bmimd.com/compounded-semaglutide-microdose/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Semaglutide Microdose: 6-month plan,129,99,-23.3,cut,https://www.bmimd.com/compounded-semaglutide-microdose/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Semaglutide Microdose: month to month,159,119,-25.2,cut,https://www.bmimd.com/compounded-semaglutide-microdose/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Semaglutide: 12-month plan,119,99,-16.8,cut,https://www.bmimd.com/compounded-semaglutide/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Semaglutide: 3-month plan,149,119,-20.1,cut,https://www.bmimd.com/compounded-semaglutide/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Semaglutide: 6-month plan,129,109,-15.5,cut,https://www.bmimd.com/compounded-semaglutide/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Semaglutide: month to month,159,129,-18.9,cut,https://www.bmimd.com/compounded-semaglutide/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Tirzepatide Microdose: 12-month plan,179,129,-27.9,cut,https://www.bmimd.com/compounded-tirzepatide-microdose/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Tirzepatide Microdose: 3-month plan,229,149,-34.9,cut,https://www.bmimd.com/compounded-tirzepatide-microdose/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Tirzepatide Microdose: 6-month plan,189,139,-26.5,cut,https://www.bmimd.com/compounded-tirzepatide-microdose/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Tirzepatide Microdose: month to month,249,169,-32.1,cut,https://www.bmimd.com/compounded-tirzepatide-microdose/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Tirzepatide: 12-month plan,179,139,-22.3,cut,https://www.bmimd.com/compounded-tirzepatide/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Tirzepatide: 3-month plan,229,159,-30.6,cut,https://www.bmimd.com/compounded-tirzepatide/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Tirzepatide: 6-month plan,189,149,-21.2,cut,https://www.bmimd.com/compounded-tirzepatide/,https://glp1updates.com/price-moves,started,month
+2026-11-10,bmiMD,true,Compounded Tirzepatide: month to month,249,179,-28.1,cut,https://www.bmimd.com/compounded-tirzepatide/,https://glp1updates.com/price-moves,started,month
+2026-11-10,Found,true,"Compounded semaglutide: cash pay, 12-month plan",169,149,-11.8,cut,https://joinfound.com/store/compounded-semaglutide,https://glp1updates.com/price-moves,,4 weeks
+2026-11-10,Found,true,"Compounded semaglutide: cash pay, 3-month plan",249,199,-20.1,cut,https://joinfound.com/store/compounded-semaglutide,https://glp1updates.com/price-moves,,4 weeks
+2026-11-10,Found,true,"Compounded semaglutide: cash pay, 6-month plan",219,179,-18.3,cut,https://joinfound.com/store/compounded-semaglutide,https://glp1updates.com/price-moves,,4 weeks
+2026-11-10,Found,true,"Compounded semaglutide: cash pay, month to month",289,269,-6.9,cut,https://joinfound.com/store/compounded-semaglutide,https://glp1updates.com/price-moves,,4 weeks
+2026-11-10,Found,true,"Compounded tirzepatide: cash pay, 12-month plan",239,199,-16.7,cut,https://joinfound.com/store/compounded-tirzepatide,https://glp1updates.com/price-moves,,4 weeks
+2026-11-10,Found,true,"Compounded tirzepatide: cash pay, 3-month plan",309,269,-12.9,cut,https://joinfound.com/store/compounded-tirzepatide,https://glp1updates.com/price-moves,,4 weeks
+2026-11-10,Found,true,"Compounded tirzepatide: cash pay, 6-month plan",289,249,-13.8,cut,https://joinfound.com/store/compounded-tirzepatide,https://glp1updates.com/price-moves,,4 weeks
+2026-11-10,Found,true,"Compounded tirzepatide: cash pay, month to month",359,339,-5.6,cut,https://joinfound.com/store/compounded-tirzepatide,https://glp1updates.com/price-moves,,4 weeks
+2026-11-10,HealthRx,true,"Compounded semaglutide: Commit & Save, 3 months",165,125,-24.2,cut,https://healthrx.com/pricing,https://glp1updates.com/price-moves,,month
+2026-11-10,HealthRx,true,"Compounded tirzepatide: Commit & Save, 3 months",214,201,-6.1,cut,https://healthrx.com/pricing,https://glp1updates.com/price-moves,,month
+2026-11-11,HealthRx,true,"Compounded tirzepatide: Commit & Save, 3 months",201,219,+9.0,rise,https://healthrx.com/pricing,https://glp1updates.com/price-moves,,month
+2026-11-12,Maximus,false,Compounded tirzepatide: 12-month plan,99.99,149.99,+50.0,rise,https://www.maximustribe.com/weight-loss,https://glp1updates.com/price-moves,,month
+2026-11-12,Maximus,false,Compounded tirzepatide: 2-month plan,199.99,249.99,+25.0,rise,https://www.maximustribe.com/weight-loss,https://glp1updates.com/price-moves,,month
+2026-11-12,Maximus,false,Compounded tirzepatide: 4-month plan,149.99,219.99,+46.7,rise,https://www.maximustribe.com/weight-loss,https://glp1updates.com/price-moves,,month
+2026-11-12,Maximus,false,Compounded tirzepatide: 6-month plan,119.99,199.99,+66.7,rise,https://www.maximustribe.com/weight-loss,https://glp1updates.com/price-moves,,month
+2026-11-16,HealthRx,true,"Compounded tirzepatide: Commit & Save, 3 months",219,199,-9.1,cut,https://healthrx.com/pricing,https://glp1updates.com/price-moves,,month
