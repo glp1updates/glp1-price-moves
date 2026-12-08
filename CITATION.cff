@@ -1,17 +1,17 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
-title: "GLP-1 telehealth price moves, to 2026-11-16"
+title: "GLP-1 telehealth price moves, to 2026-12-08"
 type: dataset
 authors:
   - name: "glp1updates"
     website: "https://glp1updates.com"
-version: "2026-11-16"
-date-released: 2026-11-16
+version: "2026-12-08"
+date-released: 2026-12-08
 license: CC-BY-4.0
 doi: "10.5281/zenodo.24056778"
 url: "https://glp1updates.com/price-moves"
 repository: "https://github.com/glp1updates/glp1-price-moves"
-abstract: "Every recorded change in the listed price of GLP-1 plans at US telehealth providers from 2026-10-13 to 2026-11-16: 50 changes at 10 providers (44 cuts, 18 of them limited-time sales, and 6 rises), each with the old price, the new price, the day it was recorded, the period the price is per and the provider's own page."
+abstract: "Every recorded change in the listed price of GLP-1 plans at US telehealth providers from 2026-10-13 to 2026-12-08: 108 changes at 17 providers (80 cuts, 44 of them limited-time sales, 26 rises and 2 sale endings), each with the old price, the new price, the day it was recorded, the period the price is per and the provider's own page."
 keywords:
   - GLP-1
   - semaglutide
